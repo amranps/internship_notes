@@ -1,1 +1,1 @@
-# internship_notes
+# perfume_project_internship

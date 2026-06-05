@@ -1,0 +1,20 @@
+*{
+    background-color: rgb(188, 131, 56);
+
+}
+#p1{
+    background-color: aquamarine;
+    color: rgb(159, 2, 2);
+}
+.one{
+    background-color: blanchedalmond;
+    color: rgb(11, 66, 11);
+}
+.container{
+    height: 220px;
+    width: 220px;
+    border: 2px solid black;
+    padding: 5px;
+    margin: 5px;
+
+}
